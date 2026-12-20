@@ -1,0 +1,20 @@
+# Original dataset
+data/
+
+# Cleaned dataset
+spotify_tracks_cleaned.csv
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Jupyter Notebook
+.ipynb_checkpoints/
+
+# Virtual environments
+venv/
+.env/
+
+# System files
+.DS_Store
+Thumbs.db
